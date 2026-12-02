@@ -4,6 +4,8 @@ DevTracker is a sprint planning and issue tracking application for engineering t
 
 **[Open the live demo](https://nikkikharkwal.github.io/DevTracker/)** · **[Browse the source](https://github.com/nikkikharkwal/DevTracker)**
 
+<img width="1470" height="956" alt="Screenshot 2026-12-02 at 11 17 58 AM (2)" src="https://github.com/user-attachments/assets/5b44b0db-61b5-4f1c-a288-fb5f72c39161" />
+
 The demo opens without sign-in and includes a sample sprint. Changes persist when you refresh the same browser tab. The repository also includes a server-backed implementation with authenticated workspace access, persistent storage, and server-enforced permissions.
 
 ## Try the demo
